@@ -3,9 +3,9 @@ CREATE TABLE tb_food_item(
     nome VARCHAR(255) NOT NULL,
     categoria VARCHAR(255) NOT NULL,
     quantidade INT NOT NULL,
-    validade DATE NOT NULL
+    validade DATE NOT NULL,
 
-    CONSTRAINT ck_produto_categoria
+    CONSTRAINT ck_food_item_categoria
         CHECK (categoria IN ( 'CARNES',
                               'HORTIFRUTI',
                               'MOLHOS',
